@@ -1,0 +1,116 @@
+archive:
+  name: NIM-app-main.zip
+  root_dir: NIM-app-main
+  mime_type: application/zip
+  compressed_size_bytes: 899331
+  uncompressed_size_bytes: 1004667
+  entries_count: 98
+
+project:
+  name: nim-app
+  stack:
+    - vite
+    - react
+    - typescript
+  config_files:
+    - index.html
+    - package.json
+    - tsconfig.json
+    - vite.config.ts
+    - eslint.config.js
+    - metadata.json
+    - README.md
+    - README.txt
+
+paths:
+  assets:
+    - assets/icons/1
+    - assets/icons/about_pulse.svg
+    - assets/icons/email.svg
+    - assets/icons/facebook.svg
+    - assets/icons/instagram.svg
+    - assets/icons/linkedin.svg
+    - assets/icons/lock.svg
+    - assets/icons/merge.svg
+    - assets/icons/profile.svg
+    - assets/icons/share.svg
+    - assets/icons/snapchat.svg
+    - assets/icons/social_involvement.svg
+    - assets/icons/telegram.svg
+    - assets/icons/tiktok.svg
+    - assets/icons/verified.svg
+    - assets/icons/x.svg
+    - assets/images/nima_logo.png
+    - assets/images/nima_logo1.png
+  public:
+    - public/assets/icons/1
+    - public/assets/icons/about_pulse.svg
+    - public/assets/icons/email.svg
+    - public/assets/icons/facebook.svg
+    - public/assets/icons/instagram.svg
+    - public/assets/icons/linkedin.svg
+    - public/assets/icons/lock.svg
+    - public/assets/icons/merge.svg
+    - public/assets/icons/profile.svg
+    - public/assets/icons/share.svg
+    - public/assets/icons/snapchat.svg
+    - public/assets/icons/social_involvement.svg
+    - public/assets/icons/telegram.svg
+    - public/assets/icons/tiktok.svg
+    - public/assets/icons/verified.svg
+    - public/assets/icons/x.svg
+    - public/assets/images/nima_logo.png
+    - public/assets/images/nima_logo1.png
+  src:
+    entry:
+      - src/main.tsx
+      - src/App.tsx
+      - src/index.css
+      - src/vite-env.d.ts
+    constants:
+      - src/constants/appColors.ts
+      - src/constants/appText.ts
+    models:
+      - src/models/conversation.ts
+      - src/models/hiRequest.ts
+      - src/models/pulse.ts
+      - src/models/pulseMessage.ts
+    services:
+      - src/services/mergeService.ts
+      - src/services/pulseService.ts
+    components:
+      - src/components/AboutPulseRequestCard.tsx
+      - src/components/AboutPulseSharedCard.tsx
+      - src/components/CameraCaptureModal.tsx
+      - src/components/MessageInput.tsx
+      - src/components/MessageList.tsx
+      - src/components/NimaAppBar.tsx
+      - src/components/NimaAvatar.tsx
+      - src/components/NimaGradientLogo.tsx
+      - src/components/NimaMessageBubble.tsx
+      - src/components/NimaSvgIcon.tsx
+      - src/components/PhotoPreviewModal.tsx
+      - src/components/PulsePlusSheet.tsx
+      - src/components/SocialRequestCard.tsx
+      - src/components/SocialSharedCard.tsx
+      - src/components/SystemMessageCard.tsx
+    screens:
+      - src/screens/AboutNimaScreen.tsx
+      - src/screens/AboutPulseScreen.tsx
+      - src/screens/ConversationScreen.tsx
+      - src/screens/CreateProfileScreen.tsx
+      - src/screens/HiRequestsScreen.tsx
+      - src/screens/HomeScreen.tsx
+      - src/screens/MergesScreen.tsx
+      - src/screens/MergingPulsesScreen.tsx
+      - src/screens/MyProfileScreen.tsx
+      - src/screens/NearbyScreen.tsx
+      - src/screens/OnboardingScreen.tsx
+      - src/screens/SocialInvolvementScreen.tsx
+      - src/screens/SplashScreen.tsx
+
+build:
+  install_cmd: npm ci
+  lint_cmd: npm run lint
+  build_cmd: npm run build
+  output_dir: dist
