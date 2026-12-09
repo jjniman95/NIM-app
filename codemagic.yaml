@@ -14,7 +14,7 @@ workflows:
           source: true
     scripts:
       - name: Install dependencies
-        script: npm ci
+        script: npm install
       - name: Run linter
         script: npm run lint
       - name: Build production bundle
