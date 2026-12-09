@@ -1,0 +1,7 @@
+{
+  "name": "NIMA",
+  "description": "NIMA - Nearby Instant Meet App. Meet. Chat. Connect.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

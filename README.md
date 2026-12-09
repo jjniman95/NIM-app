@@ -1,11 +1,22 @@
-<div align="center">
+# NIMA — Nearby Instant Meet App
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Tagline: **Meet. Chat. Connect.**
 
-  <h1>Built with AI Studio</h2>
+A React + TypeScript + Tailwind CSS rewrite of the NIMA nearby-first temporary messaging application.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Features
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+- **Splash & Onboarding**: Privacy-first and consent-first introduction flow.
+- **Profile Creation & Management**: Front-camera photo capture / gallery upload, nickname, bio, age slider, gender, interests, Ghost Mode visibility toggle, and Connect Beyond NIMA contact handles.
+- **Nearby Radar**: Real-time animated canvas radar displaying nearby Pulses with proximity indicators and Say Hi request sheets.
+- **Hi Requests & Merging**: Incoming Hi dialogs (`Silent 5 min`, `Decline`, `Ghost Accept`, `Accept`), request history list, and animated Pulses Merging transition.
+- **Temporary Merge Conversations**: Real-time 10-minute inactivity countdown timer, `Disconnect Merge` confirmation, `About Pulse` & `Social Involvement` consent-based sharing cards, and Pulse Plus preview sheets.
 
-</div>
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+Runs on `http://0.0.0.0:3000`.
